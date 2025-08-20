@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern, responsive single-page website starter." />
+  <title>Single Page Starter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Skip to content for accessibility -->
+  <a href="#home" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="logo" href="#home" aria-label="Go to home">MySite</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="nav-menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home" class="main">
+    <!-- Hero -->
+    <section class="section hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-animate>
+          <h1 id="hero-title">Build Something Beautiful</h1>
+          <p>Create a stunning one-page site with clean HTML, modern CSS, and a sprinkle of JavaScript.</p>
+          <div class="ctas">
+            <a class="btn btn-primary" href="#pricing">Get Started</a>
+            <a class="btn btn-ghost" href="#features">Explore Features</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true" data-animate>
+          <!-- Decorative SVG -->
+          <svg viewBox="0 0 600 400" role="img" aria-label="Abstract decorative art">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="var(--brand-500)"/>
+                <stop offset="100%" stop-color="var(--accent-500)"/>
+              </linearGradient>
+              <radialGradient id="g2">
+                <stop offset="0%" stop-color="var(--bg)"/>
+                <stop offset="100%" stop-color="transparent"/>
+              </radialGradient>
+            </defs>
+            <rect width="600" height="400" fill="url(#g1)"/>
+            <circle cx="450" cy="80" r="120" fill="url(#g2)" opacity="0.6"/>
+            <circle cx="140" cy="300" r="160" fill="url(#g2)" opacity="0.5"/>
+            <g opacity="0.25">
+              <path d="M0,300 C120,240 240,360 360,300 C480,240 540,280 600,260 L600,400 L0,400 Z" fill="var(--paper)"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container grid-2">
+        <div class="media ph" data-animate aria-hidden="true"></div>
+        <div class="copy" data-animate>
+          <h2 id="about-title">About This Template</h2>
+          <p>This starter includes a responsive navigation, smooth scrolling, reveal-on-scroll animations, and accessible semantic markup. Use it as a base for portfolios, product pages, or landing pages.</p>
+          <ul class="list">
+            <li>Semantic HTML5 structure</li>
+            <li>Modern CSS with variables</li>
+            <li>Vanilla JS for interactions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section bg-muted" aria-labelledby="features-title">
+      <div class="container">
+        <h2 id="features-title" class="section-title" data-animate>Features You’ll Love</h2>
+        <div class="cards" role="list">
+          <article class="card" role="listitem" data-animate>
+            <h3>Responsive</h3>
+            <p>Looks great on mobile, tablet, and desktop with a fluid grid and flexible layout.</p>
+          </article>
+          <article class="card" role="listitem" data-animate>
+            <h3>Accessible</h3>
+            <p>Keyboard friendly navigation, focus styles, and ARIA attributes where helpful.</p>
+          </article>
+          <article class="card" role="listitem" data-animate>
+            <h3>Easy Theming</h3>
+            <p>Update the color variables in <code>style.css</code> to match your brand.</p>
+          </article>
+          <article class="card" role="listitem" data-animate>
+            <h3>Lightweight</h3>
+            <p>No frameworks required—just clean, fast, vanilla code.</p>
+          </article>
+          <article class="card" role="listitem" data-animate>
+            <h3>Smooth Scrolling</h3>
+            <p>Anchor links glide to sections with an offset for the fixed header.</p>
+          </article>
+          <article class="card" role="listitem" data-animate>
+            <h3>Scroll Animations</h3>
+            <p>Elements gently reveal as they enter the viewport via IntersectionObserver.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title" class="section-title" data-animate>Gallery</h2>
+        <div class="gallery-grid">
+          <div class="tile ph" data-animate><span>Image</span></div>
+          <div class="tile ph" data-animate><span>Image</span></div>
+          <div class="tile ph" data-animate><span>Image</span></div>
+          <div class="tile ph" data-animate><span>Image</span></div>
+          <div class="tile ph" data-animate><span>Image</span></div>
+          <div class="tile ph" data-animate><span>Image</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section bg-muted" aria-labelledby="pricing-title">
+      <div class="container">
+        <h2 id="pricing-title" class="section-title" data-animate>Simple Pricing</h2>
+        <div class="pricing">
+          <article class="price-card" data-animate>
+            <h3>Starter</h3>
+            <p class="price"><span>₹</span>0</p>
+            <ul class="list small">
+              <li>1 page</li>
+              <li>Basic styles</li>
+              <li>Email support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose</a>
+          </article>
+          <article class="price-card featured" data-animate aria-label="Recommended plan">
+            <h3>Pro</h3>
+            <p class="price"><span>₹</span>999</p>
+            <ul class="list small">
+              <li>All Starter features</li>
+              <li>Animations & gallery</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose</a>
+          </article>
+          <article class="price-card" data-animate>
+            <h3>Business</h3>
+            <p class="price"><span>₹</span>2499</p>
+            <ul class="list small">
+              <li>Multi-section layout</li>
+              <li>Custom components</li>
+              <li>Dedicated support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container grid-2">
+        <div class="copy" data-animate>
+          <h2 id="contact-title">Get in Touch</h2>
+          <p>Questions, feedback, or collaboration ideas? Send a message and I’ll get back to you soon.</p>
+          <p class="muted small">This is a demo form—submitting will show a friendly message via JavaScript.</p>
+        </div>
+        <form class="form" id="contact-form" novalidate data-animate>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required placeholder="How can I help?"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-status" role="status" aria-live="polite" class="form-status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button class="to-top" aria-label="Scroll to top">↑</button>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> MySite. Built with ❤️ using HTML, CSS & JS.</p>
+    </div>
+  </footer>
+</body>
+</html>
